@@ -1,30 +1,24 @@
-<div align="center">
+![Profile Views](https://komarev.com/ghpvc/?username=gauthamk02)
 
 ### Hi, I’m Gautham Krishnan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-Deep Learning Engineer working on Medical-AI 🧠
+Deep Learning Engineer working on Medical-AI 🧠, primarily focusing on training Deep Learning Models on Ultrasound Data.
 
-GSoC'24 [@deepchem](https://github.com/deepchem/deepchem) 🧪
-
-First Prize Winner 🏆 of [Hackverse 4.0](https://hackverse.nitk.ac.in/)
+Prev: GSoC'24 [@deepchem](https://github.com/deepchem/deepchem) 🧪
 
 Member and Mentor [@amfoss](https://amfoss.in/)
 
-General programming enthusiast and geek 🤓 
+Visit my [website](https://gauthamk02.github.io/about/) to know more about me.
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=gauthamk02)
-
-<br>
-
-</div>
-
-<div align="center">
 I know:
+<div align="center">
 <table>
   <p>
+  <img src="https://raw.githubusercontent.com/Project-MONAI/MONAI/dev/docs/images/MONAI-logo-color.png" alt="monai" width="175" height="75" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="pytorch" width="50" height="50" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="50" height="50" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="aws" width="75" height="75" />
   <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" alt="python" width="50" height="50" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="50" height="50" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="50" height="50" />

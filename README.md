@@ -7,7 +7,7 @@ Prev: GSoC'24 [@deepchem](https://github.com/deepchem/deepchem) 🧪
 
 Member and Mentor [@amfoss](https://amfoss.in/)
 
-Visit my [website](https://gauthamk02.github.io/about/) to know more about me.
+Visit my [website](https://gaushn.com/about/) to know more about me.
 
 <br>
 
